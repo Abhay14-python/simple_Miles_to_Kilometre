@@ -1,3 +1,4 @@
+'''This is a simple programme with UI to convert Miles into Kilometers.'''
 import tkinter as tk
 from tkinter import ttk
 
@@ -29,4 +30,5 @@ output_label = ttk.Label(
     textvariable = output_string)
 output_label.pack(pady = 4)
 # run
+
 window.mainloop()
